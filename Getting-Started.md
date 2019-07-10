@@ -1,4 +1,4 @@
-# Get Started
+# Getting Started
 
 ## Edit the "**Settings**" sheet of "[config.xlsx](https://github.com/thangiswho/uipath_AutomationTestRobot/blob/master/src/config/config.xlsx)"(in src\config folder) to change the AutomationTestRobot's setting
 1. TestCaseFolderPath: set a folder of your test cases files (default: C:\AutomationTestRobot\TestCase)
