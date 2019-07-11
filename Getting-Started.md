@@ -23,6 +23,7 @@
 ## Want to test your own workflow (.xaml) file?
 * Set "**Unattended**" = FALSE in config.xlsx, then run the robot, choose Sub-Robot 3, pick you source folders.
 * Then, edit the generated test case files at "**GeneratedTestCaseFolderPath**", input your test data.
+* Note: each sheet name, except **Settings**, will be the name of the test case. Please choose only alphabet (filename compatible sheet-name).
 * Move edited test case files to the folder "**TestCaseFolderPath**", close all excel windows
 * Then, run the robot, choose Sub-Robot 1 (or 2), have a coffee, and see your tested result.
 
